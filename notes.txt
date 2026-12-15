@@ -1,0 +1,2 @@
+Day1 :- 15-12-2026
+https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
